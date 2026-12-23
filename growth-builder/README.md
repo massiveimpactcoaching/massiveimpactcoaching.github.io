@@ -24,6 +24,10 @@ The existing website logo, font family, and palette are reused. If external font
 - Local submission dashboard, simulated generation, one revision round, approval, ZIP export, and delivery-email draft. No email or secure download link is sent.
 - Browser-free tests for configuration, deliverables, escaping, design variants, and ZIP integrity.
 
+## Paid implementation onboarding
+
+After simulated payment, launch clients complete four technical sections; managed clients receive an additional ongoing-services section. The form reuses the existing business discovery record and saves locally. It includes customer-owned GoDaddy and Google Workspace handoff checklists, direct vendor billing, conditional existing-account questions, review/submit, and a separate internal implementation task checklist on the record. No cards, credentials or MFA codes should be entered. The customer keeps ownership and approves vendor costs and final publication. The checklist only tracks local demo status; it does not perform provider actions.
+
 ## Next phase
 
 Read `PRODUCTION-PLAN.md` before any production deployment. Keep the existing Railway chatbot isolated; deploy a separate Growth Builder backend with owner-controlled accounts. Never place API keys, payment credentials, session secrets or actual customer records in GitHub Pages or this public repository. The real backend must replace localStorage-based persistence, demo admin actions, payment simulation and browser-generated publication.

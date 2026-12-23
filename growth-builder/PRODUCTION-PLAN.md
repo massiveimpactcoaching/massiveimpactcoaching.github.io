@@ -63,3 +63,8 @@ Server status: draft -> submitted -> queued -> generated -> QA review -> custome
 ## Later enhancements
 
 AI chat assistants and instant quote tools are separate optional, confirmed products, not event deliverables. Photography/content capture is a potential future service (proposed $250–$300 session; photographer compensation and session scope to be confirmed). Keep actual content organized by customer, date, project and permissions. No photography offer is activated in this prototype.
+
+
+## Implementation onboarding (added to the demo)
+
+Production must store implementation answers and task status in a separately authorized private record, not the delivered website or public ZIP. Deliver vendor-specific instructions through an authenticated customer portal after verified payment; require customer cost approval before any delegated purchase. Configure MIC's actual delegation identity before sending these instructions. Customers create and own vendor accounts, enter their billing details on vendor checkout, and retain recovery and MFA. Use GoDaddy delegated purchase permission only if explicitly authorized; use narrowly scoped Google Workspace admin roles or guided owner setup and retain owner billing control. Confirm licensing, renewal costs and migration scope before changes. Audit delegation and approval, never collect credentials, and revoke temporary privileges after launch; retain only agreed access for managed customers. Test rollback/preservation of existing DNS and mail; validate SPF, DKIM, DMARC, site, SSL and lead routing. Separate technical completion, final publication approval, and managed scope/renewal commitments.
