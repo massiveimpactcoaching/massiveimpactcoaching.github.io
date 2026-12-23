@@ -31,7 +31,7 @@ Read `PRODUCTION-PLAN.md` before any production deployment. Keep the existing Ra
 ## Test
 
 ```sh
-node --test growth-builder/tests/core.test.cjs
+node --test growth-builder/tests/*.test.cjs
 ```
 
 Run the browser smoke test from `growth-builder/tests/browser-smoke.cjs` after installing Playwright and a Chromium browser in your development environment and serving the repository locally. A browser executable can be specified with `CHROME_PATH`. The smoke script is not a substitute for complete production testing.
